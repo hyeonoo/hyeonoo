@@ -4,7 +4,7 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=hyeonoo&label=Profile%20views&color=0e75b6&style=flat" alt="hyeonoo" /> </p>
 
 - 🔭 I’m currently working on **insurance company**
-
+- 📝 Tech Blog: **[hyeonoo's Tech Blog](https://hyeonoo-github-io.gusdn7470.workers.dev)**
 - 📫 How to reach me **gusdn7470@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
